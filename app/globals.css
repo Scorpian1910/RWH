@@ -1,0 +1,40 @@
+/* globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom theme colors via css variables (you can also use tailwind.config) */
+:root {
+  --eco-base: #f0fbf3;
+  --eco-ground: #eef7ee;
+  --eco-muted: #6b8b72;
+  --eco-legend: rgba(255,255,255,0.9);
+  --foreground: #0b2a1a;
+}
+
+/* small utility classes used by 3D Html overlays */
+.bg-eco-legend {
+  background: rgba(16, 34, 22, 0.95);
+  color: #e6fff4;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* page background */
+.bg-eco-base {
+  background: linear-gradient(180deg, #e8fdf0 0%, #f6fcf8 100%);
+}
+
+/* subtle border color */
+.border-eco-muted {
+  border-color: rgba(48, 89, 63, 0.12);
+}
+
+/* Ensure canvases are full-size inside their containers */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
